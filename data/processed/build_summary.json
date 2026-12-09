@@ -1,0 +1,25 @@
+{
+  "n_scanned": 9849,
+  "category_counts": {
+    "other": 2000,
+    "pure_forest": 4410,
+    "water_or_bare": 3273,
+    "rare": 166
+  },
+  "n_train_raw": 2169,
+  "n_train_rebalanced": 1480,
+  "n_eval": 347,
+  "n_overlap_grid_dropped": 7333,
+  "spatial_leaks": 0,
+  "rare_train": 31,
+  "rare_eval": 10,
+  "rare_train_rebalanced": 93,
+  "outputs": {
+    "vlm_train.json": "/home/bysx/Desktop/ict_v2/data/processed/vlm_train.json",
+    "vlm_eval.json": "/home/bysx/Desktop/ict_v2/data/processed/vlm_eval.json",
+    "dataset_info.json": "/home/bysx/Desktop/ict_v2/data/processed/dataset_info.json",
+    "metadata_sites.csv": "/home/bysx/Desktop/ict_v2/data/metadata/metadata_sites.csv",
+    "audit_sample5.json": "/home/bysx/Desktop/ict_v2/data/processed/audit_sample5.json"
+  },
+  "note": "Current corpus is IRSC/ELDOR-sample (single site AcumulacionAaron2B). Multi-site 1/3 stratified sampling from full IRSC/ELDOR mosaics is next after this pipeline is validated."
+}

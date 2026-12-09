@@ -1,0 +1,193 @@
+[
+  {
+    "split": "train",
+    "images": [
+      "/home/bysx/Desktop/ict_v2/data/sample/ELDOR-sample/patches/images/AcumulacionAaron2B_3_123.jpg"
+    ],
+    "image_exists": true,
+    "assistant": {
+      "dominant_class": "Bare ground",
+      "land_cover_breakdown": {
+        "Bare ground": 0.579,
+        "Gravel mounds": 0.267,
+        "Type 1 natural regeneration": 0.151
+      },
+      "rare_small_targets": [],
+      "is_pure_forest": false,
+      "disturbance_indicators": [
+        "bare_ground_present",
+        "gravel_mounds_present",
+        "disturbance_cover:Gravel mounds",
+        "disturbance_cover:Bare ground"
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "images": [
+      "/home/bysx/Desktop/ict_v2/data/sample/ELDOR-sample/patches/images/AcumulacionAaron2B_61_29.jpg"
+    ],
+    "image_exists": true,
+    "assistant": {
+      "dominant_class": "Water bodies",
+      "land_cover_breakdown": {
+        "Water bodies": 0.574,
+        "Primary Forest": 0.411,
+        "Type 1 natural regeneration": 0.015
+      },
+      "rare_small_targets": [],
+      "is_pure_forest": false,
+      "disturbance_indicators": [
+        "water_present"
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "images": [
+      "/home/bysx/Desktop/ict_v2/data/sample/ELDOR-sample/patches/images/AcumulacionAaron2B_47_75.jpg"
+    ],
+    "image_exists": true,
+    "assistant": {
+      "dominant_class": "Bare ground",
+      "land_cover_breakdown": {
+        "Bare ground": 0.964,
+        "Primary Forest": 0.036
+      },
+      "rare_small_targets": [],
+      "is_pure_forest": false,
+      "disturbance_indicators": [
+        "bare_ground_present",
+        "disturbance_cover:Bare ground"
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "images": [
+      "/home/bysx/Desktop/ict_v2/data/sample/ELDOR-sample/patches/images/AcumulacionAaron2B_25_129.jpg"
+    ],
+    "image_exists": true,
+    "assistant": {
+      "dominant_class": "Primary Forest",
+      "land_cover_breakdown": {
+        "Primary Forest": 1.0
+      },
+      "rare_small_targets": [],
+      "is_pure_forest": true,
+      "disturbance_indicators": []
+    }
+  },
+  {
+    "split": "train",
+    "images": [
+      "/home/bysx/Desktop/ict_v2/data/sample/ELDOR-sample/patches/images/AcumulacionAaron2B_55_125.jpg"
+    ],
+    "image_exists": true,
+    "assistant": {
+      "dominant_class": "Primary Forest",
+      "land_cover_breakdown": {
+        "Primary Forest": 1.0
+      },
+      "rare_small_targets": [],
+      "is_pure_forest": true,
+      "disturbance_indicators": []
+    }
+  },
+  {
+    "split": "eval",
+    "images": [
+      "/home/bysx/Desktop/ict_v2/data/sample/ELDOR-sample/patches/images/AcumulacionAaron2B_5_145.jpg"
+    ],
+    "image_exists": true,
+    "assistant": {
+      "dominant_class": "Type 1 natural regeneration",
+      "land_cover_breakdown": {
+        "Type 1 natural regeneration": 0.665,
+        "Bare ground": 0.335
+      },
+      "rare_small_targets": [],
+      "is_pure_forest": false,
+      "disturbance_indicators": [
+        "bare_ground_present",
+        "disturbance_cover:Bare ground"
+      ]
+    }
+  },
+  {
+    "split": "eval",
+    "images": [
+      "/home/bysx/Desktop/ict_v2/data/sample/ELDOR-sample/patches/images/AcumulacionAaron2B_39_87.jpg"
+    ],
+    "image_exists": true,
+    "assistant": {
+      "dominant_class": "Type 2 natural regeneration",
+      "land_cover_breakdown": {
+        "Type 2 natural regeneration": 0.397,
+        "Water bodies": 0.246,
+        "Primary Forest": 0.162,
+        "Bare ground": 0.138,
+        "Type 1 natural regeneration": 0.057
+      },
+      "rare_small_targets": [],
+      "is_pure_forest": false,
+      "disturbance_indicators": [
+        "water_present",
+        "bare_ground_present",
+        "disturbance_cover:Bare ground"
+      ]
+    }
+  },
+  {
+    "split": "eval",
+    "images": [
+      "/home/bysx/Desktop/ict_v2/data/sample/ELDOR-sample/patches/images/AcumulacionAaron2B_41_23.jpg"
+    ],
+    "image_exists": true,
+    "assistant": {
+      "dominant_class": "Bare ground",
+      "land_cover_breakdown": {
+        "Bare ground": 0.912,
+        "Type 1 natural regeneration": 0.087
+      },
+      "rare_small_targets": [],
+      "is_pure_forest": false,
+      "disturbance_indicators": [
+        "bare_ground_present",
+        "disturbance_cover:Bare ground"
+      ]
+    }
+  },
+  {
+    "split": "eval",
+    "images": [
+      "/home/bysx/Desktop/ict_v2/data/sample/ELDOR-sample/patches/images/AcumulacionAaron2B_61_115.jpg"
+    ],
+    "image_exists": true,
+    "assistant": {
+      "dominant_class": "Primary Forest",
+      "land_cover_breakdown": {
+        "Primary Forest": 1.0
+      },
+      "rare_small_targets": [],
+      "is_pure_forest": true,
+      "disturbance_indicators": []
+    }
+  },
+  {
+    "split": "eval",
+    "images": [
+      "/home/bysx/Desktop/ict_v2/data/sample/ELDOR-sample/patches/images/AcumulacionAaron2B_51_123.jpg"
+    ],
+    "image_exists": true,
+    "assistant": {
+      "dominant_class": "Primary Forest",
+      "land_cover_breakdown": {
+        "Primary Forest": 1.0
+      },
+      "rare_small_targets": [],
+      "is_pure_forest": true,
+      "disturbance_indicators": []
+    }
+  }
+]
