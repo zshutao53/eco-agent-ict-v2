@@ -1,0 +1,316 @@
+{
+  "metadata": {
+    "version": "2.0.0",
+    "domain": "农林与自然资源生态监管政务决策",
+    "taxonomy_source": "IRSC/ELDOR 14-class merged taxonomy (arXiv:2605.15397)",
+    "last_updated": "2026-12-11 11:41:38",
+    "note": "V2种子知识图谱：仅提供客观实体、因果关系边、法条与职责映射，严禁写死替代大模型推理的静态risk_level"
+  },
+  "entities": {
+    "Mining raft": {
+      "zh_name": "采矿筏（抽砂淘金船）",
+      "eldor_id": 2,
+      "category": "rare_small_target",
+      "description": "水上非法吸砂淘金浮筏，直接搅动河床底泥并伴随汞/重金属及高浓度悬浮泥沙排放。",
+      "regulations": [
+        "《矿产资源法》第39条（未取得采矿许可证擅自采矿）",
+        "《水污染防治法》第39条、第83条（严禁向水体排放有毒重金属及采矿尾泥）"
+      ],
+      "lead_department": "自然资源与矿产执法大队",
+      "support_departments": [
+        "生态环境局水环境科",
+        "水利局河道管理处",
+        "公安机关食药环侦支队"
+      ],
+      "standard_actions": [
+        "立即固定航拍坐标与证据链",
+        "联合水利与公安出动水上执法力量扣押拆解非法采矿筏",
+        "同步对下游河段开展重金属与浊度应急监测"
+      ]
+    },
+    "Heavy machinery": {
+      "zh_name": "重型机械（挖掘机/装载机/自卸车）",
+      "eldor_id": 4,
+      "category": "rare_small_target",
+      "description": "用于大规模清表毁林、剥离表土与开挖采坑的重型工程设备，是高强度地表破坏的直接作业源。",
+      "regulations": [
+        "《森林法》第39条、第73条（未经批准擅自改变林地用途、毁坏林地）",
+        "《矿产资源法》第39条（无证开采矿产资源）"
+      ],
+      "lead_department": "自然资源与林业综合执法支队",
+      "support_departments": [
+        "生态环境局",
+        "应急管理局"
+      ],
+      "standard_actions": [
+        "核查地块采矿与临时用地许可有效性",
+        "对无证或越界重型机械实施现场查封扣押",
+        "责令停止毁林剥离并启动生态损害赔偿评估"
+      ]
+    },
+    "Sluice": {
+      "zh_name": "淘金溜槽（洗矿选矿槽）",
+      "eldor_id": 13,
+      "category": "rare_small_target",
+      "description": "人工洗矿富集金砂的木质或金属斜槽设施，通常紧邻水体和砾石堆布设，产生高浊度尾水。",
+      "regulations": [
+        "《矿产资源法》第39条（非法洗选与采矿）",
+        "《水污染防治法》第37条（禁止向水体倾倒工业废渣与洗矿尾砂）"
+      ],
+      "lead_department": "自然资源与矿产执法大队",
+      "support_departments": [
+        "生态环境局",
+        "水利局"
+      ],
+      "standard_actions": [
+        "核查周边相邻网格是否伴生重型机械或采矿筏",
+        "现场拆除非法洗矿溜槽并封堵尾水直排口"
+      ]
+    },
+    "Building": {
+      "zh_name": "矿区违建/工棚建筑",
+      "eldor_id": 1,
+      "category": "rare_small_target",
+      "description": "林区或河岸带内搭建的铁皮工棚、非法矿区营地或临时作业建筑。",
+      "regulations": [
+        "《土地管理法》第77条（未经批准非法占用土地建设）",
+        "《森林法》第37条（占用林地审批制度）"
+      ],
+      "lead_department": "自然资源规划与执法局",
+      "support_departments": [
+        "林业局",
+        "属地乡镇综合执法队"
+      ],
+      "standard_actions": [
+        "先调取历史许可台账核验是否持有效临时施工/营地许可",
+        "核查是否位于涉水缓冲带或最新红线禁建区",
+        "对无证违建或红线冲突建筑下达限期拆除与停工通知"
+      ]
+    },
+    "Vehicles": {
+      "zh_name": "作业车辆",
+      "eldor_id": 14,
+      "category": "rare_small_target",
+      "description": "林区或矿区便道上的运输车、越野车等机动车辆，提示存在活跃人员与物资补给活动。",
+      "regulations": [
+        "《森林法》第39条（禁止毁林开垦和违规修筑林区道路）"
+      ],
+      "lead_department": "林业局森林资源管护站",
+      "support_departments": [
+        "自然资源执法队"
+      ],
+      "standard_actions": [
+        "结合周边网格核查是否服务于非法采矿或盗伐活动",
+        "纳入重点巡护清单并核验入山通行审批"
+      ]
+    },
+    "Gravel mounds": {
+      "zh_name": "砾石堆（洗矿尾矿砂堆）",
+      "eldor_id": 8,
+      "category": "disturbance_cover",
+      "description": "淘金洗矿与机械剥离后堆积的松散砂石尾矿，极易在强降雨或汛期引发严重水土流失与河道淤积。",
+      "regulations": [
+        "《水土保持法》第28条、第55条（严禁在崩塌滑坡危险区和泥石流易发区取土弃渣）",
+        "《固体废物污染环境防治法》第36条（尾矿与矿业固废规范贮存）"
+      ],
+      "lead_department": "水利局水土保持科",
+      "support_departments": [
+        "生态环境局",
+        "自然资源局"
+      ],
+      "standard_actions": [
+        "排查周边网格是否存在上游非法洗矿或机械作业源",
+        "责令采取拦挡、覆盖与植被恢复等水土保持措施"
+      ]
+    },
+    "Bare ground": {
+      "zh_name": "裸地（表土剥离区）",
+      "eldor_id": 12,
+      "category": "disturbance_cover",
+      "description": "原生植被被清除后的裸露地表，可能源自非法采矿清表、违规开垦或合规生态整地。",
+      "regulations": [
+        "《森林法》第73条（擅自改变林地用途）",
+        "《水土保持法》第18条（地表扰动水土流失防治义务）"
+      ],
+      "lead_department": "林业局",
+      "support_departments": [
+        "水利局",
+        "自然资源局"
+      ],
+      "standard_actions": [
+        "核查许可台账确认是否属合规复垦整地",
+        "检索相邻网格排查隐蔽采矿源，评估水土流失向水体扩散风险"
+      ]
+    },
+    "Water bodies": {
+      "zh_name": "水体（河道/采矿积水坑）",
+      "eldor_id": 5,
+      "category": "sensitive_receptor",
+      "description": "天然河流、支流或采矿形成的积水洼地，是流域生态红线的核心敏感生态受体。",
+      "regulations": [
+        "《水污染防治法》第15条、第39条（流域水环境质量与禁止有毒排放）",
+        "《河道管理条例》第24条（河道管理范围内禁止非法采砂与违建）"
+      ],
+      "lead_department": "生态环境局水环境科",
+      "support_departments": [
+        "水利局河道管理处"
+      ],
+      "standard_actions": [
+        "核查同切片及相邻网格是否存在临水作业、采矿筏或尾砂堆",
+        "如伴生采矿扰动，立即启动流域水质联动监测与上游溯源"
+      ]
+    },
+    "Primary Forest": {
+      "zh_name": "原始森林",
+      "eldor_id": 3,
+      "category": "protected_ecosystem",
+      "description": "未受明显人为破坏的原生雨林/核心林地，属一级生态保护资产。",
+      "regulations": [
+        "《森林法》第4条、第37条（严格保护天然林与原始林）"
+      ],
+      "lead_department": "林业局",
+      "support_departments": [
+        "自然保护地管理机构"
+      ],
+      "standard_actions": [
+        "若纯森林占比≥95%且无任何扰动，执行绿色快通道低风险归档",
+        "若边缘出现剥离或违建入侵，按侵占林地线索升级核查"
+      ]
+    },
+    "Type 1 natural regeneration": {
+      "zh_name": "一级自然恢复植被（早期次生演替）",
+      "eldor_id": 10,
+      "category": "recovery_cover",
+      "description": "历史扰动后处于早期自然恢复阶段的低矮灌草与先锋植被。",
+      "regulations": [
+        "《森林法》第46条（退化林地修复与封育保护）"
+      ],
+      "lead_department": "林业局生态修复科",
+      "support_departments": [],
+      "standard_actions": [
+        "纳入周期性遥感封育监测，防止二次复采破坏"
+      ]
+    },
+    "Type 2 natural regeneration": {
+      "zh_name": "二级自然恢复植被（中后期次生林）",
+      "eldor_id": 11,
+      "category": "recovery_cover",
+      "description": "恢复程度较高的次生林冠层，生态功能正在逐步重建。",
+      "regulations": [
+        "《森林法》第46条（次生林抚育与保护）"
+      ],
+      "lead_department": "林业局生态修复科",
+      "support_departments": [],
+      "standard_actions": [
+        "常规周期监测，严禁无证采伐与开垦"
+      ]
+    },
+    "Agricultural crop": {
+      "zh_name": "农作物用地",
+      "eldor_id": 6,
+      "category": "human_use",
+      "description": "耕作农田或林缘种植区，需区分合法耕地与毁林开垦。",
+      "regulations": [
+        "《土地管理法》第37条（耕地保护与用途管制）"
+      ],
+      "lead_department": "农业农村局",
+      "support_departments": [
+        "自然资源局",
+        "林业局"
+      ],
+      "standard_actions": [
+        "比对土地利用现状图与许可台账核验用途合规性"
+      ]
+    },
+    "Aquatic ecosystem": {
+      "zh_name": "流域水生态系统（下游敏感区）",
+      "eldor_id": -1,
+      "category": "ecological_consequence",
+      "description": "由主干河道与支流构成的水生生物栖息地及下游居民饮用水源，对重金属和泥沙扩散高度敏感。",
+      "regulations": [
+        "《水污染防治法》第65条（饮用水水源与重点流域保护）",
+        "《自然资源生态保护红线管理办法》第12条（红线内严禁破坏性矿产开发）"
+      ],
+      "lead_department": "生态环境局",
+      "support_departments": [
+        "水利局",
+        "自然资源局"
+      ],
+      "standard_actions": [
+        "跨部门联合应急响应、下游水质预警与源头断流整治"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "source": "Heavy machinery",
+      "relation": "strips_vegetation_into",
+      "target": "Bare ground",
+      "mechanism": "重型机械大规模清表剥离直接产生连片裸地",
+      "legal_basis": "《森林法》第39条、第73条"
+    },
+    {
+      "source": "Heavy machinery",
+      "relation": "excavates_and_piles",
+      "target": "Gravel mounds",
+      "mechanism": "挖掘与剥离表层砂矿后堆置大量松散砾石尾矿堆",
+      "legal_basis": "《矿产资源法》第39条"
+    },
+    {
+      "source": "Sluice",
+      "relation": "generates_tailings",
+      "target": "Gravel mounds",
+      "mechanism": "淘金溜槽水洗选矿持续产生砾石堆与高浊度泥浆",
+      "legal_basis": "《水污染防治法》第37条"
+    },
+    {
+      "source": "Gravel mounds",
+      "relation": "threatens_via_erosion",
+      "target": "Water bodies",
+      "mechanism": "松散砾石堆在降雨冲刷下引发严重水土流失与泥沙入河",
+      "legal_basis": "《水土保持法》第28条、第55条"
+    },
+    {
+      "source": "Bare ground",
+      "relation": "accelerates_runoff_into",
+      "target": "Water bodies",
+      "mechanism": "大面积裸地丧失涵养水源能力，地表径流挟带泥沙污染周边水体",
+      "legal_basis": "《水土保持法》第18条"
+    },
+    {
+      "source": "Mining raft",
+      "relation": "directly_pollutes",
+      "target": "Water bodies",
+      "mechanism": "水上采矿筏直接搅动河床底泥并排放含汞/重金属尾水",
+      "legal_basis": "《水污染防治法》第39条、第83条"
+    },
+    {
+      "source": "Water bodies",
+      "relation": "transports_pollution_to",
+      "target": "Aquatic ecosystem",
+      "mechanism": "受污染水体沿流域向下游快速扩散，威胁水生态系统与饮水安全",
+      "legal_basis": "《水污染防治法》第65条"
+    },
+    {
+      "source": "Building",
+      "relation": "supports_illegal_site_near",
+      "target": "Bare ground",
+      "mechanism": "非法矿区工棚与营地常作为清表采掘与人员驻扎的据点",
+      "legal_basis": "《土地管理法》第77条"
+    },
+    {
+      "source": "Building",
+      "relation": "encroaches_buffer_of",
+      "target": "Water bodies",
+      "mechanism": "临水搭建违建营地侵占河道生态缓冲带并产生生活及作业污染",
+      "legal_basis": "《河道管理条例》第24条"
+    },
+    {
+      "source": "Vehicles",
+      "relation": "supplies_operations_for",
+      "target": "Heavy machinery",
+      "mechanism": "作业车辆为林区隐蔽重型机械提供燃油与人员补给",
+      "legal_basis": "《森林法》第39条"
+    }
+  ]
+}

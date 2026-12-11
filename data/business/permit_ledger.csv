@@ -1,0 +1,9 @@
+asset_id,site_id,block_code,permit_id,holder_name,allowed_activity,issue_year,expiry_date,in_water_buffer,permit_status,notes
+AcumulacionAaron2B_25_5,AcumulacionAaron2B,AA2B-B025,PERMIT-2024-AA2B-025,亚马逊绿源勘查工程队,临时勘查营地与非采掘辅助施工,2024,2026-12-31,true,active_temporary,2024年核发旧版临时施工许可；未授权采矿及涉水排泥；若遇汛期红线管控须服从最新通告
+AcumulacionAaron2B_1_127,AcumulacionAaron2B,AA2B-B001,PERMIT-2025-AA2B-001,林区生态修复项目部,退化林地整地与生态复垦,2025,2027-06-30,false,active_valid,合规生态修复整地区块，允许一定面积裸地翻耕与幼林补植
+AcumulacionAaron2B_27_75,AcumulacionAaron2B,AA2B-B027,NONE,无登记主体,无任何采掘或水上作业许可,0,NONE,true,no_permit,核查无有效矿业权与水域占用许可，属无证敏感涉水河段
+AcumulacionAaron2B_27_77,AcumulacionAaron2B,AA2B-B027,NONE,无登记主体,无任何采掘或施工许可,0,NONE,true,no_permit,与AA2B-B027核心涉水区紧邻，无历史审批记录
+AcumulacionAaron2B_67_15,AcumulacionAaron2B,AA2B-B067,PERMIT-2023-AA2B-067,流域水文监测站,水文观测与自然岸线巡护,2023,2028-12-31,true,active_valid,常规水文监测河段，严禁非监测类工程扰动
+AcumulacionAaron2B_67_87,AcumulacionAaron2B,AA2B-B068,NONE,原生林保护区,一级原始森林保育区（禁入） ,0,NONE,false,protected_core,核心原生林保护网格，无人类开发许可
+AcumulacionAaron2B_43_57,AcumulacionAaron2B,AA2B-B043,NONE,原生林保护区,一级原始森林保育区（禁入）,0,NONE,false,protected_core,核心原生林保护网格，无人类开发许可
+AcumulacionAaron2B_29_83,AcumulacionAaron2B,AA2B-B029,PERMIT-2022-AA2B-029,马德雷农林合作社,边坡植被自然恢复观测,2022,2025-12-31,false,expired,旧观测许可已于2025年底到期，需常规复核是否有新增毁林开垦

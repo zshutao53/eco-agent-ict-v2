@@ -1,0 +1,65 @@
+{
+  "tag": "lora_v2",
+  "total_samples": 347,
+  "api_success_count": 347,
+  "avg_latency_sec": 2.426,
+  "metrics": {
+    "strict_json_rate": 1.0,
+    "any_json_rate": 1.0,
+    "schema_compliance_rate": 1.0,
+    "zero_risk_leak_rate": 1.0,
+    "dominant_class_acc": 0.7666,
+    "dominant_class_macro_f1": 0.479,
+    "pure_forest_acc": 0.9107,
+    "pure_forest_precision": 0.8313,
+    "pure_forest_recall": 0.9708,
+    "pure_forest_f1": 0.8956,
+    "false_early_stop_rate": 0.1286,
+    "pure_forest_miss_rate": 0.0292,
+    "rare_target_precision": 1.0,
+    "rare_target_recall": 0.3,
+    "rare_target_f1": 0.4615,
+    "rare_exact_class_match_rate": 0.1,
+    "breakdown_mae": 0.1737
+  },
+  "confusion_counts": {
+    "pure_forest": {
+      "tp": 133,
+      "fp_dangerous_early_stop": 27,
+      "tn": 183,
+      "fn_missed_early_stop": 4
+    },
+    "rare_target": {
+      "tp": 3,
+      "fp": 0,
+      "tn": 337,
+      "fn": 7
+    }
+  },
+  "by_category": {
+    "other": {
+      "total": 76,
+      "schema_compliance_rate": 1.0,
+      "dominant_class_acc": 0.5395,
+      "pure_forest_acc": 0.6842
+    },
+    "pure_forest": {
+      "total": 137,
+      "schema_compliance_rate": 1.0,
+      "dominant_class_acc": 0.9708,
+      "pure_forest_acc": 0.9708
+    },
+    "rare": {
+      "total": 10,
+      "schema_compliance_rate": 1.0,
+      "dominant_class_acc": 0.8,
+      "pure_forest_acc": 1.0
+    },
+    "water_or_bare": {
+      "total": 124,
+      "schema_compliance_rate": 1.0,
+      "dominant_class_acc": 0.6774,
+      "pure_forest_acc": 0.9758
+    }
+  }
+}

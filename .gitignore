@@ -8,3 +8,12 @@ cache/
 models/
 data/sample/
 *.log
+
+# V2 local artifacts & large media
+__pycache__/
+.DS_Store
+eldor_sample_images/
+*.mp4
+*.mov
+*.zip
+*.last_evolved.json
